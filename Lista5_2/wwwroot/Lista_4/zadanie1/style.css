@@ -1,0 +1,46 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F7ED;
+    color: #222;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+#info {
+    color: #7CA982;
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20 px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #C2A83E;
+    color: black;
+}
+
+td.even {
+    background-color: #6319f8;
+}
+
+td.odd {
+    background-color: #fcfff5;
+}
+
+td:hover {
+    outline: 2px solid #2c3e50;
+    font-weight: bold;
+}

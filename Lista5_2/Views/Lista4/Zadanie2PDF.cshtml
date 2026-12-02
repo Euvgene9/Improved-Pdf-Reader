@@ -1,0 +1,48 @@
+@model Lista5_2.Models.Zadanie2PdfModels
+@{
+	Layout = null;
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/Lista_4/zadanie2/style.css" />
+</head>
+<body>
+    <main class="dokument">
+        <p><strong>Miejscowość:</strong> Wrocław</p>
+        <p><strong>Data:</strong>@Model.Date r.</p>
+        <p>
+            <strong>Dane wnioskodawcy / strony:</strong>
+            ..........................................................................
+        </p>
+
+        <h1>UMOWA / PODANIE</h1>
+
+        <p class="content">
+            Ja, niżej podpisany/a, niniejszym oświadczam i potwierdzam przyjęcie
+            warunków określonych w niniejszym dokumencie. Wszystkie podane przeze
+            mnie dane są zgodne ze stanem faktycznym.
+        </p>
+        <p class="content">
+            Zobowiązuję się do przestrzegania postanowień umowy/podania oraz
+            przyjmuję do wiadomości, że niniejszy dokument staje się ważny z chwilą
+            wstawienia daty oraz złożenia podpisu w wyznaczonych poniżej polach.
+        </p>
+
+        <div class="fields">
+            <div class="field">
+                <p class="etykieta">Data</p>
+                <div class="date-value">@Model.Date</div>
+            </div>
+
+            <div class="field">
+                <p class="etykieta">Podpis</p>
+                <img src="@Model.SignatureUrl" alt = "Podpis" width="500" height="270">
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

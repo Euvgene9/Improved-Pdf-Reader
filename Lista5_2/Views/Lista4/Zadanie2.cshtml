@@ -1,0 +1,57 @@
+﻿@page
+@model Lista5_2.Views.Lista4.Zadanie2Model
+@{
+	Layout = null;
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="~/Lista_4/zadanie2/style.css" />
+    <script src="~/Lista_4/zadanie2/signature.js" defer></script>
+</head>
+<body>
+    @Html.AntiForgeryToken()
+    <main class="dokument">
+        <p><strong>Miejscowość:</strong> Wrocław</p>
+        <p><strong>Data:</strong> ................................ r.</p>
+        <p>
+            <strong>Dane wnioskodawcy / strony:</strong>
+            ..........................................................................
+        </p>
+
+        <h1>UMOWA / PODANIE</h1>
+
+        <p class="content">
+            Ja, niżej podpisany/a, niniejszym oświadczam i potwierdzam przyjęcie
+            warunków określonych w niniejszym dokumencie. Wszystkie podane przeze
+            mnie dane są zgodne ze stanem faktycznym.
+        </p>
+        <p class="content">
+            Zobowiązuję się do przestrzegania postanowień umowy/podania oraz
+            przyjmuję do wiadomości, że niniejszy dokument staje się ważny z chwilą
+            wstawienia daty oraz złożenia podpisu w wyznaczonych poniżej polach.
+        </p>
+
+        <div class="fields">
+            <div class="field">
+                <p class="etykieta">Data (kliknij w pole)</p>
+                <canvas id="canvasDate" width="500" height="270"></canvas>
+            </div>
+
+            <div class="field">
+                <p class="etykieta">Podpis</p>
+                <canvas id="canvasSignature" width="500" height="270"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <div class="przyciski">
+        <button id="btnPrint" type="button" data-pdf-url=" @Url.Action("Zadanie2PDF", "Lista4")">Drukuj / Pobierz PDF</button>
+        <button id="btnSign" type="button">Pobierz podpis (.png)</button>
+    </div>
+</body>
+</html>
+
